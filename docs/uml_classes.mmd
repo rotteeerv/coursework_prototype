@@ -1,0 +1,19 @@
+classDiagram
+  class Category{
+    +id: int
+    +name: str
+    +type: "income|expense"
+  }
+  class Transaction{
+    +id: int
+    +date: date
+    +amount: float
+    +description: str
+  }
+  class Budget{
+    +id: int
+    +month: YYYY-MM
+    +limit_amount: float
+  }
+  Category "1" <.. "many" Transaction: категорія
+  Category "1" <.. "many" Budget: бюджет для категорії

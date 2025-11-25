@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "kr_python_finance_app"
+version = "0.1.0"
+description = "Personal finance manager (PySide6 + SQLAlchemy) for coursework"
+authors = [{name="Student", email="student@example.com"}]
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5",
+    "SQLAlchemy>=2.0",
+    "pydantic>=2.6",
+    "pandas>=2.0",
+    "pytest>=8.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
